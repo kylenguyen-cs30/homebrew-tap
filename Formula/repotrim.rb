@@ -1,8 +1,8 @@
 class Repotrim < Formula
   desc "Trim repository context for LLMs and AI coding harnesses"
   homepage "https://github.com/kylenguyen-cs30/repotrim"
-  url "https://github.com/kylenguyen-cs30/repotrim/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "3cbd20ff414ffd4a6fb20860db285e6351adf13dcbcda96c0ddb02e6a5eff934"
+  url "https://github.com/kylenguyen-cs30/repotrim/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "25b95206b1593cfc120fbe5750a6f668ea7817fd0f084ffed4863f3fb6633c5f"
   license "MIT"
   head "https://github.com/kylenguyen-cs30/repotrim.git", branch: "main"
 
