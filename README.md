@@ -6,6 +6,7 @@ Homebrew formulae for `kylenguyen-cs30` tools.
 
 ```bash
 brew tap kylenguyen-cs30/tap
+brew trust kylenguyen-cs30/tap
 brew install repotrim
 ```
 
